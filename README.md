@@ -28,6 +28,12 @@ Speed and pitch are saved to the voice you are using, so each voice keeps its ow
 - **Updates**: the app checks by itself when it opens, and Check for update does it on demand.
 - **Log**: a diagnostics report you can share when something goes wrong.
 
+## What changed in 2.98
+
+- **The language you choose is the language it reads in**, for everything, until you change it.
+- **A piece of a sentence is no longer made twice**, so speech starts sooner.
+- **Nothing about how it sounds has changed.**
+
 ## Installing
 
 Download the newest APK and open it on the phone:
