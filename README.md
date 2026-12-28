@@ -8,9 +8,10 @@ The Voices tab holds one list: the voices for the language you have selected. Ta
 
 - **English**: 28 voices, British and American, in Compact and Pro quality. About 21 to 24 MB each.
 - **Hindi**: 3 voices. About 21 MB each.
-- **Bengali**: one voice with 16 speakers, male and female. About 26 MB.
 - **Built-in Eloquence**: nine voices that need no download and no data connection.
 - **eSpeak NG**: built in, with English, Hindi and Bengali data.
+
+The Bengali voices were removed from the list in 2.57. If Bengali was the chosen language, the app clears that choice and says so.
 
 The voices you download come from the Piper and sherpa-onnx voice projects and run on the phone. If Voxara has no voice for a language, it uses the phone's own voice for that sentence rather than staying silent.
 
